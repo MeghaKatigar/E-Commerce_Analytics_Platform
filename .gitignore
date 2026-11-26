@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+
+# Data and generated files
+data/
+logs/
+dbt/targets/
+dbt/dbt_packages/
+dbt/logs/
